@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hey, I’m Josh 👋
 
-<!--
-**josh421-creator/josh421-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Building practical AI products at Legitafri.**
 
-Here are some ideas to get you started:
+I’m focused on turning ambitious ideas into useful software: conversational AI, WhatsApp automation, developer tools, and systems that are clear, reliable, and easy to use.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I’m building
+
+### [Cyclops One](https://github.com/josh421-creator/cyclops)
+A conversational-first WhatsApp assistant with natural-language tools, voice and media support, interactive learning, and the Cyclops model family.
+
+## Current interests
+
+- AI assistants and tool orchestration
+- JavaScript and Node.js
+- WhatsApp automation
+- Data systems and product engineering
+- Teaching algorithms with interactive visuals
+
+## Tech I work with
+
+`JavaScript` · `Node.js` · `SQLite` · `PostgreSQL` · `Supabase` · `GitHub`
+
+---
+
+*Part of the Josh System journey. Building one useful step at a time.*
