@@ -1,10 +1,17 @@
-# Josh
+# Josh Phiri
 
-### Software Developer · AI Products · Backend Engineering
+### Full-Stack Developer · AI Engineer · Computer Science Student
 
-I build practical software with JavaScript and Node.js, with a focus on useful AI integrations, reliable automation, and clear user experiences.
+I’m a Computer Science student at **Copperbelt University** building web, mobile, backend, and AI-powered products. I enjoy turning practical problems into software that people can use.
 
-## Selected project
+## What I work on
+
+- **Web and mobile:** React, React Native, JavaScript, TypeScript
+- **Backend and data:** Node.js, Python, SQL, Supabase, PostgreSQL
+- **AI engineering:** model training and fine-tuning, evaluation, voice experiences, and AI product integration
+- **Systems programming:** C++20 and Rust; currently exploring Anthropic’s Rattle research preview
+
+## Selected work
 
 ### Cyclops One — Legitafri
 
@@ -16,29 +23,28 @@ A conversational WhatsApp assistant designed to make a broad set of tools usable
 - Tool orchestration for learning, games, reminders, coding, and utilities
 - Automated checks for message policy, authorization, and command loading
 
-**Stack:** Node.js 26 · JavaScript · Baileys · SQLite · Zod · Docker · GitHub Actions
+**Stack:** Node.js · JavaScript · Baileys · SQLite · Zod · Docker · GitHub Actions
 
 The [Cyclops repository](https://github.com/josh421-creator/cyclops) is private while the project is in active development.
 
-## Open-source starters
+### Open-source starters
 
-Small early-stage projects exploring practical problems across a few stacks:
+Small early-stage projects focused on practical problems:
 
-- [QueueWise](https://github.com/josh421-creator/queuewise) — TypeScript, Node.js, Supabase · privacy-conscious service queues
+- [QueueWise](https://github.com/josh421-creator/queuewise) — TypeScript, Node.js, Supabase · service queues
 - [PrivacyLedger](https://github.com/josh421-creator/privacyledger) — Python, SQLite · local retention tracking
-- [LogSieve](https://github.com/josh421-creator/logsieve) — Rust · offline incident log redaction
-- [SharedMeter](https://github.com/josh421-creator/sharedmeter) — C++20 and Rattle (research preview) · transparent shared utility billing
+- [LogSieve](https://github.com/josh421-creator/logsieve) — Rust · offline log redaction
+- [SharedMeter](https://github.com/josh421-creator/sharedmeter) — C++20 and Rattle exploration · shared utility billing
 
-These are starter projects and are not presented as production-ready services.
+These are starter projects, not production-ready services.
+
+## Next major project
+
+**AI Call Center** — a voice support system that can answer inbound customer calls and make requested callbacks using AI voices, with a clear path to a human agent. The aim is to offer a toll-free caller experience where supported by local carriers and providers. The business still pays telephony and AI service costs; availability and pricing depend on region.
 
 ## Engineering focus
 
-- Backend services and API integrations
-- AI tool orchestration and evaluation
-- Access control, privacy, and dependable message handling
-- Developer tools and interactive learning experiences
-
-Cyclops One carries forward ideas from my earlier Josh System work, with an emphasis on practical, maintainable engineering.
+I care about useful AI, clear user experiences, reliable backend services, privacy-aware data handling, and software that is understandable enough to maintain.
 
 ---
 
