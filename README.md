@@ -27,7 +27,7 @@ Small early-stage projects exploring practical problems across a few stacks:
 - [QueueWise](https://github.com/josh421-creator/queuewise) — TypeScript, Node.js, Supabase · privacy-conscious service queues
 - [PrivacyLedger](https://github.com/josh421-creator/privacyledger) — Python, SQLite · local retention tracking
 - [LogSieve](https://github.com/josh421-creator/logsieve) — Rust · offline incident log redaction
-- [SharedMeter](https://github.com/josh421-creator/sharedmeter) — C++20 · transparent shared utility billing
+- [SharedMeter](https://github.com/josh421-creator/sharedmeter) — C++20 and Rattle (research preview) · transparent shared utility billing
 
 These are starter projects and are not presented as production-ready services.
 
