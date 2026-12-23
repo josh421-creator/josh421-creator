@@ -20,6 +20,17 @@ A conversational WhatsApp assistant designed to make a broad set of tools usable
 
 The [Cyclops repository](https://github.com/josh421-creator/cyclops) is private while the project is in active development.
 
+## Open-source starters
+
+Small early-stage projects exploring practical problems across a few stacks:
+
+- [QueueWise](https://github.com/josh421-creator/queuewise) — TypeScript, Node.js, Supabase · privacy-conscious service queues
+- [PrivacyLedger](https://github.com/josh421-creator/privacyledger) — Python, SQLite · local retention tracking
+- [LogSieve](https://github.com/josh421-creator/logsieve) — Rust · offline incident log redaction
+- [SharedMeter](https://github.com/josh421-creator/sharedmeter) — C++20 · transparent shared utility billing
+
+These are starter projects and are not presented as production-ready services.
+
 ## Engineering focus
 
 - Backend services and API integrations
