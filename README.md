@@ -7,9 +7,9 @@ I’m a Computer Science student at **Copperbelt University** building web, mobi
 ## What I work on
 
 - **Web and mobile:** React, React Native, JavaScript, TypeScript
-- **Backend and data:** Node.js, Python, SQL, Supabase, PostgreSQL
+- **Backend and data:** Node.js, Python, SQL, MySQL, PostgreSQL, Supabase
 - **AI engineering:** model training and fine-tuning, evaluation, voice experiences, and AI product integration
-- **Systems programming:** C++20 and Rust; currently exploring Anthropic’s Rattle research preview
+- **Programming languages:** Java, C, C++20, and Rust; currently exploring Anthropic’s Rattle research preview
 
 ## Selected work
 
